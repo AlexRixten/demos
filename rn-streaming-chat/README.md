@@ -1,5 +1,7 @@
 # rn-streaming-chat
 
+Video: [Почему AI-чат на React Native дёргается — и 3 правки, которые это чинят](https://youtu.be/ApRQdza091U)
+
 Why an AI chat in React Native stutters on a stream of tokens — and three small fixes.
 
 The same recorded answer plays into four versions of one chat. Each version differs from the previous one by a few lines:
