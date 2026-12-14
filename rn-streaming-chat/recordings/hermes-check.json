@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "meta": {
+    "name": "hermes-check",
+    "recordedAt": "2026-12-05T00:00:00Z",
+    "recorder": "node",
+    "runtime": "handmade",
+    "notes": "Тестовая запись для проверки replayText в Hermes: куски, разрезанные посреди символа, лежат в base64."
+  },
+  "exchanges": [
+    {
+      "request": {
+        "method": "GET",
+        "url": "https://example.invalid/check",
+        "headers": {}
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "content-type": "text/plain; charset=utf-8"
+        },
+        "ttfb": 100,
+        "chunks": [
+          {
+            "t": 120,
+            "base64": "0J/R"
+          },
+          {
+            "t": 300,
+            "base64": "gNC40LLQtQ=="
+          },
+          {
+            "t": 480,
+            "text": "т из записи"
+          },
+          {
+            "t": 660,
+            "text": "! Проверяем"
+          },
+          {
+            "t": 840,
+            "base64": "INGB0LrQu9C10LnQutGDINCyIEhlcm1lcyDwnw=="
+          },
+          {
+            "t": 1020,
+            "base64": "kYsg0Lgg"
+          },
+          {
+            "t": 1200,
+            "text": "кир"
+          },
+          {
+            "t": 1380,
+            "text": "иллицу посреди байтов — всё должно быть целым."
+          }
+        ],
+        "end": {
+          "t": 1560,
+          "reason": "complete"
+        }
+      }
+    }
+  ]
+}
